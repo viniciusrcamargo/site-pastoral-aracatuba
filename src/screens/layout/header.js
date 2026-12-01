@@ -1,6 +1,6 @@
 import Logo from "../../assets/img/logo-pastoral.png";
 import imgLogin from "../../assets/img/login.png";
-import { Link } from "react-router-
+import { Link } from "react-router-d
 
 export default function Header() {
   return (
