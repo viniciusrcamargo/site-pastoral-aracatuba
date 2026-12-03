@@ -1,7 +1,9 @@
 import Imagem1 from '../../assets/img/slide1.jpeg';
 import Imagem2 from '../../assets/img/slide2.jpeg';
 import Imagem3 from '../../assets/img/slide3.jpeg';
-import Imagem5 from '../../assets/img/slide5.jpeg';
+import Imagem4 from '../../assets/img/slide5.jpeg';
+import Imagem5 from '../../assets/img/slide6.jpeg';
+import Imagem6 from '../../assets/img/slide7.jpeg';
 
 export default function Carrosel() {
   return (
@@ -33,7 +35,19 @@ export default function Carrosel() {
             type="button"
             data-bs-target="#carroselImagens"
             data-bs-slide-to="3"
-            aria-label="Slide 4"
+            aria-label="Slide 5"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carroselImagens"
+            data-bs-slide-to="4"
+            aria-label="Slide 6"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carroselImagens"
+            data-bs-slide-to="5"
+            aria-label="Slide 7"
           ></button>
         </div>
 
@@ -90,11 +104,41 @@ export default function Carrosel() {
           </div>
 
           <div className="carousel-item hero-carousel-item">
-            <img src={Imagem5} alt="Sobriedade e Vida Nova" />
+            <img src={Imagem4} alt="Atividades da Pastoral da Sobriedade" />
             <div className="hero-overlay">
               <h2 className="hero-title">Pastoral da Sobriedade</h2>
               <p className="hero-subtitle">
-                Ação concreta da igreja, na luta contra os males das dependências.
+                Acompanhamento, esperança e dignidade para pessoas em situação de dependência.
+              </p>
+            </div>
+          </div>
+
+          <div className="carousel-item hero-carousel-item">
+            <img src={Imagem5} alt="Bispo participa da capacitação" />
+            <div className="hero-overlay">
+              <h2 className="hero-title">Curso de capacitação de novos agentes</h2>
+              <p className="hero-subtitle">
+                Dom Sérgio participa do primeiro dia do curso de capacitação de novos agentes da Pastoral da Sobriedade.
+              </p>
+              <div>
+                <a
+                  href="https://sobriedadeata.wordpress.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold"
+                >
+                  <i className="bi bi-journal-text me-1"></i> Conheça mais sobre nós
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div className="carousel-item hero-carousel-item">
+            <img src={Imagem6} alt="Bispo participa da capacitação" />
+            <div className="hero-overlay">
+              <h2 className="hero-title">Curso de capacitação de novos agentes</h2>
+              <p className="hero-subtitle">
+                Agentes formados no curso de capacitação da Pastoral da Sobriedade.
               </p>
               <div>
                 <a
