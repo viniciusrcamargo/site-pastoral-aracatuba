@@ -43,7 +43,7 @@ export default function Enderecos() {
       cidade: "Castilho",
       titulo: "Paróquia São José - Castilho",
       endereco: "Av. Dr. Getúlio Vargas, Nº 746-788, Castilho - SP",
-      reuniao: "Todas as Segundas-feiras às 20h00",
+      reuniao: "Todas as Terças-feiras às 20h00",
       mapaSrc: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3727.995858825848!2d-51.49035272386119!3d-20.87221716834139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9490b711943f65b7%3A0x592c05815cb1f452!2sIgreja%20Matriz%20da%20Par%C3%B3quia%20S%C3%A3o%20Jos%C3%A9!5e0!3m2!1spt-BR!2sbr!4v1768251776735!5m2!1spt-BR!2sbr"
     },
     {
